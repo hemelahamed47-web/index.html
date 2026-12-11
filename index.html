@@ -1,4 +1,4 @@
-   <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
@@ -23,7 +23,6 @@
     color: var(--text);
     line-height: 1.55;
   }
-  /* Top Official Bar */
   .topbar {
     background: var(--navy);
     color: #fff;
@@ -59,8 +58,6 @@
     font-weight: 700;
     cursor: pointer;
   }
-
-  /* Header & Multi-Page Navigation */
   header {
     background: #fff;
     border-bottom: 1px solid var(--border);
@@ -135,8 +132,6 @@
     color: #fff;
     border-color: var(--blue);
   }
-
-  /* Buttons */
   .btn {
     display: inline-block;
     padding: 10px 16px;
@@ -153,8 +148,6 @@
   .btn-white { background: #fff; color: var(--navy); }
   .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.6); }
   .btn-wa { background: #059669; color: #fff; }
-
-  /* Layout & Cards */
   main {
     max-width: 1140px;
     margin: 0 auto;
@@ -169,7 +162,6 @@
   }
   .page-banner h1 { font-size: 20px; font-weight: 800; margin-bottom: 4px; }
   .page-banner p { font-size: 12px; color: #DBEAFE; }
-
   .hero {
     background: linear-gradient(135deg, #0A2540 0%, #004FA3 55%, #0066CC 100%);
     color: #fff;
@@ -180,7 +172,6 @@
   }
   .hero h1 { font-size: 22px; font-weight: 800; margin: 10px 0; line-height: 1.3; }
   .hero p { font-size: 13px; color: #E2E8F0; margin-bottom: 16px; }
-
   .card {
     background: #fff;
     border: 1px solid #E2E8F0;
@@ -207,8 +198,6 @@
   .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
   .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
   .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-
-  /* Trust & Stats */
   .stat-box {
     background: #fff;
     border: 1px solid var(--border);
@@ -218,8 +207,6 @@
   }
   .stat-num { font-size: 18px; font-weight: 800; color: var(--blue); }
   .stat-lbl { font-size: 11px; font-weight: 700; color: var(--muted); }
-
-  /* Forms */
   label {
     display: block;
     font-size: 12px;
@@ -242,7 +229,6 @@
     border-color: var(--blue);
     background: #fff;
   }
-
   .step-tabs {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -259,7 +245,6 @@
     color: #475569;
   }
   .step-tab.on { background: var(--blue); color: #fff; }
-
   .result-box {
     background: #EFF6FF;
     border: 1.5px solid var(--blue);
@@ -269,8 +254,6 @@
     font-size: 13px;
     color: var(--navy);
   }
-
-  /* Timeline */
   .timeline {
     display: flex;
     flex-wrap: wrap;
@@ -291,15 +274,10 @@
     color: #fff;
     border-color: var(--blue);
   }
-
-  /* Tables & Lists */
   .info-table { width: 100%; border-collapse: collapse; font-size: 13px; }
   .info-table td { padding: 9px 8px; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
   .info-table td:first-child { font-weight: 700; color: var(--navy); width: 38%; }
-
   .hidden { display: none !important; }
-
-  /* Footer & Floating WA */
   footer {
     background: var(--navy);
     color: #CBD5E1;
@@ -327,7 +305,6 @@
 </head>
 <body>
 
-<!-- Top Official Announcement Bar -->
 <div class="topbar">
   <div class="topbar-inner">
     <div>
@@ -343,7 +320,6 @@
   </div>
 </div>
 
-<!-- Sticky Corporate Header -->
 <header>
   <div class="header-inner">
     <div class="brand-row">
@@ -357,7 +333,6 @@
       <button class="btn btn-blue" style="padding:8px 14px; font-size:12px;" onclick="openPage('apply')">Apply Visa</button>
     </div>
 
-    <!-- Multi-Page Navigation Tabs -->
     <nav class="nav-bar">
       <button class="nav-item active" id="nav-home" onclick="openPage('home')">Home</button>
       <button class="nav-item" id="nav-about" onclick="openPage('about')">About &amp; License</button>
@@ -388,7 +363,6 @@
         <button class="btn btn-outline" onclick="openPage('about')">Verify License (RL-1965)</button>
       </div>
 
-      <!-- Quick Visa Requirements Search -->
       <div class="card" style="margin-top:20px; color:var(--text);">
         <div style="font-weight:800; font-size:15px; color:var(--navy);">Quick Visa &amp; Job Requirements Checker</div>
         <div style="font-size:12px; color:var(--muted); margin-bottom:8px;">দেশ ও ক্যাটাগরি নির্বাচন করে প্রয়োজনীয় কাগজপত্রের তালিকা দেখুন</div>
@@ -429,7 +403,6 @@
       </div>
     </div>
 
-    <!-- Corporate Trust Highlights -->
     <div class="grid-4" style="margin-bottom:20px;">
       <div class="stat-box">
         <div class="stat-num">RL-1965</div>
@@ -449,7 +422,6 @@
       </div>
     </div>
 
-    <!-- Trust Pillars -->
     <h2 class="section-title">কেন GLOBAL RECRUITMENT &amp; TRAVELS LTD. বিশ্বস্ত?</h2>
     <p class="section-sub">সরকারি অনুমোদন, সরাসরি কর্পোরেট অফিস এবং স্বচ্ছ কার্যপদ্ধতি</p>
     <div class="grid-2" style="margin-bottom:20px;">
@@ -471,7 +443,6 @@
       </div>
     </div>
 
-    <!-- 4-Step Process -->
     <div class="card card-blue">
       <h2 class="section-title">৪ ধাপে কাজের প্রক্রিয়া</h2>
       <p class="section-sub">আবেদন থেকে ফ্লাইট পর্যন্ত প্রতিটি ধাপ</p>
@@ -499,7 +470,6 @@
       </div>
     </div>
 
-    <!-- Client Reviews -->
     <div class="card">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
         <div>
@@ -648,7 +618,6 @@
       </div>
 
       <form id="visaAppForm" onsubmit="handleVisaSubmit(event)">
-        <!-- Step 1 -->
         <div id="formStep1">
           <label>পূর্ণ নাম (পাসপোর্ট অনুযায়ী) *</label>
           <input type="text" id="vFullName" required placeholder="Full Name as per Passport">
@@ -667,7 +636,6 @@
           <button type="button" class="btn btn-blue" style="width:100%; margin-top:16px;" onclick="switchFormStep(2)">Next: Step 2 →</button>
         </div>
 
-        <!-- Step 2 -->
         <div id="formStep2" class="hidden">
           <div class="grid-2">
             <div>
@@ -715,7 +683,6 @@
           </div>
         </div>
 
-        <!-- Step 3 -->
         <div id="formStep3" class="hidden">
           <label>পাসপোর্ট স্ক্যান কপি (PDF/JPG) *</label>
           <input type="file" id="vFilePassport" accept=".pdf,.jpg,.jpeg,.png" required>
@@ -806,7 +773,6 @@
 
 </main>
 
-<!-- Corporate Footer -->
 <footer>
   <div class="footer-inner">
     <div class="grid-3" style="margin-bottom:16px;">
@@ -1086,6 +1052,4 @@
   renderReviewBox();
 </script>
 </body>
-</html>
-
-
+   </html>
